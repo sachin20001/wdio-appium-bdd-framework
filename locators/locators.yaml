@@ -1,0 +1,4 @@
+Calculator :
+  plus : '~plus'
+  equals : '~equals'
+  result : 'id=com.google.android.calculator:id/result_final'
