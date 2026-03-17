@@ -3,7 +3,7 @@ name: WDIO Automation Tests
 on:
   push:
     branches: [ main ]
-  workflows_dispatch:  
+  workflow_dispatch:  
 
 jobs:
   test:
